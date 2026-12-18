@@ -1,0 +1,22 @@
+name: harmony
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: communication
+  tags:
+    - communication
+    - voice-ai
+    - sales
+    - remote
+about:
+  title: Harmony
+  description: Build, test, and publish voice AI agents, search contacts and calls, read transcripts, and query call analytics in Harmony
+  icon: https://cdn.harmony.ai/files/press/originals/harmony-logomark-white-512-v1.png
+remote:
+  transport_type: streamable-http
+  url: https://api.harmony.ai/api/mcp
+oauth:
+  - provider: harmony
+    secret: harmony.personal_access_token
+    env: HARMONY_PERSONAL_ACCESS_TOKEN
